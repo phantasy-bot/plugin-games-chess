@@ -1,0 +1,21 @@
+{
+  "name": "@phantasy/plugin-games-chess",
+  "version": "2.0.0",
+  "description": "Chess game plugin for Phantasy companions.",
+  "displayName": "Games Chess",
+  "workspace": "character",
+  "extensionKind": "behavior",
+  "adminSurface": {
+    "tabId": "games-chess",
+    "label": "Games Chess",
+    "section": "character",
+    "workspace": "character",
+    "kind": "generic",
+    "keywords": [
+      "chess",
+      "games",
+      "play",
+      "companion"
+    ]
+  }
+}
